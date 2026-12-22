@@ -5,182 +5,203 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy Birthday Abhuuu 💗</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#1e2a40;color:#fff5ef;font-family:Arial,sans-serif}
-.page{display:none;min-height:100vh;padding:45px 20px;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+body{margin:0;font-family:Georgia,serif;background:#101a35;color:#fff5ed}
+.page{display:none;min-height:100vh;text-align:center;align-items:center;justify-content:center;flex-direction:column;padding:30px 15px;position:relative;overflow:hidden}
 .page.active{display:flex}
-h1{font-family:Georgia,serif;font-style:italic;font-size:clamp(38px,7vw,72px);font-weight:normal;margin:10px}
-.subtitle{color:#cbd5e6;font-size:18px;margin:18px}
-button{cursor:pointer;border:0;font-size:17px;font-weight:bold;padding:18px 35px;border-radius:40px;background:#f5dce7;color:#29354b;transition:.3s}
-button:hover{transform:scale(1.05)}
-/* COVER */
-#page1{background:radial-gradient(ellipse at center,#344765,#19243a)}
-.gift{position:relative;width:180px;height:150px;margin:75px auto 45px;cursor:pointer;animation:bob 2s infinite}
-.gift .box{position:absolute;bottom:0;width:180px;height:112px;background:linear-gradient(135deg,#ed9dbb,#ad5277);border:3px solid #f8d8e4;border-radius:5px;box-shadow:0 18px 35px #111a2b}
-.gift .lid{position:absolute;top:22px;left:-10px;width:200px;height:35px;background:#f4bfd2;border:3px solid #ffe7ef;border-radius:5px;z-index:2;transform-origin:left bottom;transition:transform .8s}
-.gift .ribbon{position:absolute;left:75px;bottom:0;width:30px;height:112px;background:#fff0cf;z-index:3}
-.gift .lid:before,.gift .lid:after{content:"";position:absolute;width:48px;height:30px;border:8px solid #fff0cf;border-radius:50% 50% 0 50%;top:-35px}
-.gift .lid:before{left:42px;transform:rotate(25deg)}
-.gift .lid:after{right:42px;transform:scaleX(-1) rotate(25deg)}
+h1{font-size:clamp(38px,7vw,65px);font-weight:normal;font-style:italic;color:#ffdce9;text-shadow:0 0 20px #f49abd}
+p{font-size:18px;line-height:1.7}
+button{border:0;border-radius:40px;padding:15px 28px;background:#f5d5e3;color:#263650;font-size:16px;font-weight:bold;cursor:pointer;margin:12px}
+button:hover{transform:scale(1.06)}
+.small{letter-spacing:4px;color:#e9b8cf;font-size:12px}
+
+/* PAGE 1 */
+#page1{background:radial-gradient(circle,#344665,#101a35)}
+.gift{width:180px;height:140px;background:#dc82a9;position:relative;margin:65px 0 35px;cursor:pointer;box-shadow:0 0 40px #f49ac5}
+.gift:before{content:"";position:absolute;width:28px;height:140px;background:#ffe6ed;left:76px}
+.lid{position:absolute;top:-27px;left:-12px;width:204px;height:35px;background:#f4b7d0;border:3px solid #ffe7ef;transition:.7s}
+.lid:before,.lid:after{content:"";position:absolute;width:45px;height:30px;border:8px solid #fff0cf;border-radius:50% 50% 0 50%;top:-37px}
+.lid:before{left:42px}
+.lid:after{right:42px;transform:scaleX(-1)}
 .gift.open .lid{transform:translateY(-55px) rotate(-20deg)}
-@keyframes bob{50%{transform:translateY(-10px)}}
-.small{letter-spacing:3px;color:#eac9d7;font-size:13px;margin-top:20px}
-/* FLOWER PAGE */
-#page2{background:radial-gradient(ellipse at center,#344760,#202c43);overflow:hidden}
-.garden{height:390px;width:min(850px,95vw);display:flex;justify-content:space-around;align-items:flex-end;position:relative;margin:10px auto 20px}
-.plant{height:330px;width:30%;position:relative}
-.stem{position:absolute;bottom:5px;left:50%;width:5px;height:220px;background:linear-gradient(90deg,#537d55,#a6c27d,#466a4b);border-radius:100%;transform:rotate(-3deg);transform-origin:bottom;animation:grow 2s ease-out both}
-.plant:nth-child(2) .stem{height:265px}
-.plant:nth-child(3) .stem{height:205px;transform:rotate(5deg)}
-.leaf{position:absolute;width:75px;height:30px;background:linear-gradient(140deg,#c0d99b,#62875d);border-radius:100% 0 100% 0;bottom:100px;left:50%;transform:rotate(-28deg);box-shadow:inset 0 2px 5px #e0efb0}
-.leaf.two{bottom:145px;transform:scaleX(-1) rotate(-28deg);left:5%}
-.plant:nth-child(2) .leaf{bottom:115px}
-.plant:nth-child(2) .leaf.two{bottom:175px}
-.flower{position:absolute;bottom:215px;left:50%;width:150px;height:150px;transform:translateX(-50%) scale(.1);animation:bloom 2s 1s forwards}
-.plant:nth-child(2) .flower{bottom:260px;width:185px;height:185px}
-.plant:nth-child(3) .flower{bottom:205px}
-.petal{position:absolute;left:50%;top:50%;width:57px;height:91px;margin:-45px 0 0 -28px;border-radius:65% 65% 48% 48%;transform-origin:50% 95%;background:radial-gradient(ellipse at 45% 28%,#fff0f5 0%,#f3b9d0 32%,#c879a1 72%,#874969 100%);border:1px solid #f8dce9;box-shadow:inset 4px 4px 9px #fff8, inset -5px -6px 9px #7c345455,0 2px 6px #1115}
-.petal:nth-child(1){transform:rotate(0deg) translateY(-24px)}
-.petal:nth-child(2){transform:rotate(60deg) translateY(-24px)}
-.petal:nth-child(3){transform:rotate(120deg) translateY(-24px)}
-.petal:nth-child(4){transform:rotate(180deg) translateY(-24px)}
-.petal:nth-child(5){transform:rotate(240deg) translateY(-24px)}
-.petal:nth-child(6){transform:rotate(300deg) translateY(-24px)}
-.flower:after{content:"";position:absolute;top:50%;left:50%;width:23px;height:23px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0a7,#d5a94b 65%,#9b7031);box-shadow:0 0 12px #f7d88b}
-@keyframes bloom{to{transform:translateX(-50%) scale(1)}}
-@keyframes grow{from{height:0}to{}}
-.butterfly{position:absolute;top:25%;left:-80px;font-size:45px;animation:fly 9s linear infinite}
-@keyframes fly{0%{left:-80px;top:30%;transform:rotate(15deg)}50%{top:12%;transform:rotate(-15deg)}100%{left:110%;top:35%;transform:rotate(15deg)}}
-/* CHOICES */
-#page3{background:#1c283e}
-.scrap{background:#f8f2e5;color:#28364e;width:min(1200px,96vw);padding:35px 12px 25px;border:10px solid #fff9eb;background-image:linear-gradient(45deg,#c1d4e6 25%,transparent 25%),linear-gradient(-45deg,#c1d4e6 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#c1d4e6 75%),linear-gradient(-45deg,transparent 75%,#c1d4e6 75%);background-size:66px 66px;background-position:0 0,0 33px,33px -33px,-33px 0}
-.cards{display:flex;gap:25px;justify-content:center;flex-wrap:wrap;margin:35px 0}
-.choice{width:min(340px,90vw);min-height:270px;background:#fffbed;border:3px solid #354761;box-shadow:8px 8px 0 #8499ad;color:#28364e;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;cursor:pointer;transition:.3s}
-.choice:hover{transform:translateY(-9px) rotate(-1deg)}
-.choice:nth-child(2){background:#923d59;color:#fff5ee;border-color:#713147;box-shadow:8px 8px 0 #8499ad}
-.choice .symbol{font-size:52px}
-.choice h2{font-family:Georgia,serif;font-style:italic;font-size:30px;font-weight:normal;margin:0}
-.choice small{letter-spacing:2px}
-footer{letter-spacing:2px;font-size:12px;color:#56677b}
-/* POPUPS */
-.modal{display:none;position:fixed;inset:0;background:#111b2beF;z-index:10;align-items:center;justify-content:center;padding:18px}
-.modal.show{display:flex}
-.modalbox{position:relative;background:#fff7ee;color:#29354b;padding:35px;border-radius:8px;width:min(600px,95vw);max-height:90vh;overflow:auto;text-align:center;box-shadow:0 15px 60px #0008}
-.modalbox h2{font-family:Georgia,serif;font-style:italic;font-size:34px}
-.close{position:absolute;right:14px;top:10px;background:transparent;padding:5px 12px;font-size:25px}
-.song{margin:18px auto}
-.song iframe{width:100%;height:170px;border:0}
-.letter{text-align:left;line-height:1.9;white-space:pre-line;font-size:17px}
-.cake{font-size:85px}
-.candle{font-size:35px;animation:glow .7s infinite alternate}
-@keyframes glow{to{text-shadow:0 0 20px #ff9b3e}}
-@media(max-width:650px){.garden{height:300px}.plant{transform:scale(.75);transform-origin:bottom}.scrap{padding:20px 8px}.choice{min-height:210px}.page{padding:30px 12px}}
+#page1{background-image:radial-gradient(white 1px,transparent 1px);background-size:50px 50px}
+
+/* PAGE 2 FLOWERS */
+#page2{background:radial-gradient(ellipse,#354b64,#101a35)}
+.garden{display:flex;justify-content:center;align-items:flex-end;gap:30px;height:360px;width:100%;max-width:750px}
+.plant{height:310px;width:180px;position:relative;transform-origin:bottom;animation:sway 4s ease-in-out infinite alternate}
+.plant:nth-child(2){animation-delay:-2s}
+.plant:nth-child(3){animation-delay:-1s}
+.stem{position:absolute;bottom:0;left:50%;height:210px;width:6px;background:linear-gradient(90deg,#385e48,#a1c77c,#42664a);border-radius:50%;transform:rotate(-3deg)}
+.plant:nth-child(2) .stem{height:260px}
+.leaf{position:absolute;width:75px;height:28px;background:linear-gradient(120deg,#c1db9a,#527c54);border-radius:100% 0 100% 0;bottom:100px;left:50%;transform:rotate(-25deg)}
+.leaf.two{left:5%;bottom:150px;transform:scaleX(-1) rotate(-25deg)}
+.flower{position:absolute;left:50%;bottom:205px;width:140px;height:140px;transform:translateX(-50%) scale(.1);animation:openFlower 3s ease-out forwards}
+.plant:nth-child(2) .flower{bottom:255px;width:170px;height:170px}
+.petal{position:absolute;left:50%;top:50%;width:54px;height:88px;margin:-44px 0 0 -27px;border-radius:65% 65% 45% 45%;transform-origin:50% 95%;background:radial-gradient(ellipse at 40% 25%,#fff1f6,#f2b1cc 45%,#a9507d 100%);box-shadow:inset 3px 3px 8px #fff9,inset -5px -5px 8px #71305055}
+.petal:nth-child(1){transform:rotate(0deg) translateY(-20px)}
+.petal:nth-child(2){transform:rotate(60deg) translateY(-20px)}
+.petal:nth-child(3){transform:rotate(120deg) translateY(-20px)}
+.petal:nth-child(4){transform:rotate(180deg) translateY(-20px)}
+.petal:nth-child(5){transform:rotate(240deg) translateY(-20px)}
+.petal:nth-child(6){transform:rotate(300deg) translateY(-20px)}
+.flower:after{content:"";position:absolute;width:22px;height:22px;background:#e7bd62;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 12px #ffe5a4}
+@keyframes openFlower{0%{transform:translateX(-50%) scale(.1) rotate(-20deg)}70%{transform:translateX(-50%) scale(1.12)}100%{transform:translateX(-50%) scale(1)}}
+@keyframes sway{from{rotate:-3deg}to{rotate:4deg}}
+.butterfly{position:absolute;top:20%;left:-60px;font-size:45px;animation:fly 10s linear infinite}
+@keyframes fly{0%{left:-60px;top:30%}50%{top:12%}100%{left:110%;top:35%}}
+.petal-fall{position:absolute;top:-30px;color:#f6b5d0;font-size:23px;animation:fall 8s linear infinite}
+.petal-fall:nth-of-type(2){left:20%;animation-delay:2s}
+.petal-fall:nth-of-type(3){left:70%;animation-delay:4s}
+@keyframes fall{to{transform:translateY(110vh) rotate(400deg)}}
+
+/* PAGE 3 */
+#page3{background:#f6e4e9;color:#283750;background-image:linear-gradient(45deg,#d5c8e5 25%,transparent 25%),linear-gradient(-45deg,#d5c8e5 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#d5c8e5 75%),linear-gradient(-45deg,transparent 75%,#d5c8e5 75%);background-size:55px 55px;background-position:0 0,0 27px,27px -27px,-27px 0}
+#page3 h1{color:#9b496e;text-shadow:none}
+.choices{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;margin:25px 0}
+.choice{width:260px;min-height:220px;background:#fff8ef;border:3px solid #a66b85;box-shadow:7px 7px 0 #9e8297;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;color:#29364e;padding:20px;transition:.3s}
+.choice:hover{transform:translateY(-8px) rotate(-2deg)}
+.choice:nth-child(2){background:#984b6b;color:white}
+.symbol{font-size:48px}
+
+/* PAGES 4-6 */
+.detail{background:radial-gradient(ellipse,#354761,#101a35)}
+.card{background:#fff7ef;color:#29364e;padding:30px;width:min(650px,95%);margin:25px auto;line-height:1.9;text-align:left;box-shadow:0 0 30px #f1a9c8}
+.song{margin:20px 0}
+iframe{width:100%;height:170px;border:0;margin-top:10px}
+.cake{font-size:100px}
+.letter{text-align:left;white-space:pre-line}
+.back{position:absolute;top:12px;left:12px;font-size:13px;padding:10px 17px}
+@media(max-width:600px){.garden{gap:0;transform:scale(.85)}.plant{width:32%}.choice{width:90%}}
 </style>
 </head>
+
 <body>
 
-<section id="page1" class="page active">
- <div class="small">A LITTLE SOMETHING FOR SOMEONE SPECIAL</div>
- <h1>happy birthdayy abhuuu ♡</h1>
- <p class="subtitle">A little gift, made with all my love.</p>
- <div class="gift" onclick="openGift()" id="gift">
-  <div class="lid"></div><div class="box"></div><div class="ribbon"></div>
- </div>
- <p class="subtitle">A surprise waiting for uu 🥹</p>
- <p class="small">CLICK THE GIFT BOX TO OPEN</p>
-</section>
-
-<section id="page2" class="page">
- <h1>A little magic for you ♡</h1>
- <p class="subtitle">Something beautiful is blooming just for you...</p>
- <div class="garden">
-  <div class="butterfly">🦋</div>
-  <div class="plant">
-   <div class="stem"></div><div class="leaf"></div><div class="leaf two"></div>
-   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i></div>
-  </div>
-  <div class="plant">
-   <div class="stem"></div><div class="leaf"></div><div class="leaf two"></div>
-   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i></div>
-  </div>
-  <div class="plant">
-   <div class="stem"></div><div class="leaf"></div><div class="leaf two"></div>
-   <div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i></div>
-  </div>
- </div>
- <p class="subtitle">A flower for every little reason you're special. ♡</p>
- <button onclick="showPage(3)">Continue to your surprise →</button>
-</section>
-
-<section id="page3" class="page">
- <div class="small">M A D E &nbsp; W I T H &nbsp; A L L &nbsp; M Y &nbsp; L O V E</div>
- <h1>for my sister from another mother ♡</h1>
- <p class="subtitle">Three little surprises, just for you.</p>
- <div class="scrap">
-  <h1 style="font-size:40px">Pick your little surprise ✧</h1>
-  <div class="cards">
-   <div class="choice" onclick="openModal('songs')">
-    <div class="symbol">♫</div><h2>Our songs</h2><small>A LITTLE SOUNDTRACK</small>
-   </div>
-   <div class="choice" onclick="openModal('letter')">
-    <div class="symbol">✉</div><h2>A letter for you</h2><small>OPEN WHENEVER</small>
-   </div>
-   <div class="choice" onclick="openModal('cake')">
-    <div class="symbol">🎂</div><h2>Make a wish</h2><small>YOUR SPECIAL MOMENT</small>
-   </div>
-  </div>
-  <footer>ALWAYS & FOREVER · LOVE YOUUU ♡</footer>
- </div>
-</section>
-
-<div class="modal" id="songs">
- <div class="modalbox">
-  <button class="close" onclick="closeModal('songs')">×</button>
-  <h2>Our little soundtrack ♡</h2>
-  <p>Two songs that remind me of you.</p>
-  <div class="song"><b>Always — Daniel Caesar</b><iframe src="https://www.youtube.com/embed/pKFd12id5oQ" allowfullscreen></iframe></div>
-  <div class="song"><b>Nothing — Bruno Major</b><iframe src="https://www.youtube.com/embed/ucRVDoFkcxc" allowfullscreen></iframe></div>
- </div>
+<!-- PAGE 1: COVER -->
+<section class="page active" id="page1">
+<p class="small">A LITTLE SOMETHING FOR SOMEONE SPECIAL</p>
+<h1>happy birthdayy abhuuu ♡</h1>
+<p>A little gift, made with all my love.</p>
+<div class="gift" id="gift" onclick="openGift()">
+<div class="lid"></div>
 </div>
+<p>A surprise waiting for uu 🥹</p>
+<p class="small">CLICK THE GIFT BOX TO OPEN</p>
+</section>
 
-<div class="modal" id="letter">
- <div class="modalbox">
-  <button class="close" onclick="closeModal('letter')">×</button>
-  <h2>A letter for you ♡</h2>
-  <div class="letter">Ilysm. You're my sister from another mother. I can't believe we got this close in less than a month. If I could, I would give my life to you. You're the best thing that came into my life. You made this year so full of happiness. Always remember, I'm here for you, always and forever. 🫶💞
+<!-- PAGE 2: FLOWERS -->
+<section class="page" id="page2">
+<button class="back" onclick="showPage(1)">← Back</button>
+<h1>A little magic for you ♡</h1>
+<p>Something beautiful is blooming just for you...</p>
+<div class="garden">
+<div class="butterfly">🦋</div>
+
+<div class="plant">
+<div class="stem"></div><div class="leaf"></div><div class="leaf two"></div>
+<div class="flower">
+<i class="petal"></i><i class="petal"></i><i class="petal"></i>
+<i class="petal"></i><i class="petal"></i><i class="petal"></i>
+</div></div>
+
+<div class="plant">
+<div class="stem"></div><div class="leaf"></div><div class="leaf two"></div>
+<div class="flower">
+<i class="petal"></i><i class="petal"></i><i class="petal"></i>
+<i class="petal"></i><i class="petal"></i><i class="petal"></i>
+</div></div>
+
+<div class="plant">
+<div class="stem"></div><div class="leaf"></div><div class="leaf two"></div>
+<div class="flower">
+<i class="petal"></i><i class="petal"></i><i class="petal"></i>
+<i class="petal"></i><i class="petal"></i><i class="petal"></i>
+</div></div>
+</div>
+<div class="petal-fall">✿</div>
+<div class="petal-fall">✿</div>
+<div class="petal-fall">✿</div>
+<p>May your life bloom with happiness. ♡</p>
+<button onclick="showPage(3)">Continue to your surprise →</button>
+</section>
+
+<!-- PAGE 3: CHOICES -->
+<section class="page" id="page3">
+<button class="back" onclick="showPage(2)">← Back</button>
+<p class="small">MADE WITH ALL MY LOVE</p>
+<h1>Pick your little surprise ✧</h1>
+<p>For my sister from another mother ♡</p>
+<div class="choices">
+<div class="choice" onclick="showPage(4)">
+<div class="symbol">♫</div><h2>Our songs</h2><small>A LITTLE SOUNDTRACK</small>
+</div>
+<div class="choice" onclick="showPage(5)">
+<div class="symbol">✉</div><h2>A letter for you</h2><small>OPEN WHENEVER</small>
+</div>
+<div class="choice" onclick="showPage(6)">
+<div class="symbol">🎂</div><h2>Make a wish</h2><small>YOUR SPECIAL MOMENT</small>
+</div>
+</div>
+<p>ALWAYS & FOREVER · LOVE YOUUU ♡</p>
+</section>
+
+<!-- PAGE 4: SONGS -->
+<section class="page detail" id="page4">
+<button class="back" onclick="showPage(3)">← Back to choices</button>
+<h1>Our little soundtrack ♡</h1>
+<p>Two songs for you, Abhuuu.</p>
+<div class="card">
+<div class="song"><b>Always — Daniel Caesar</b>
+<iframe src="https://www.youtube.com/embed/pKFd12id5oQ" allowfullscreen></iframe></div>
+<div class="song"><b>Nothing — Bruno Major</b>
+<iframe src="https://www.youtube.com/embed/ucRVDoFkcxc" allowfullscreen></iframe></div>
+</div>
+<button onclick="showPage(3)">Back to surprises ♡</button>
+</section>
+
+<!-- PAGE 5: LETTER -->
+<section class="page detail" id="page5">
+<button class="back" onclick="showPage(3)">← Back to choices</button>
+<h1>A letter for you ♡</h1>
+<p>From me, to my sister from another mother.</p>
+<div class="card letter">Ilysm. You're my sister from another mother. I can't believe we got this close in less than a month. If I could, I would give my life to you. You're the best thing that came into my life. You made this year so full of happiness. Always remember, I'm here for you, always and forever. 🫶💞
 
 Just come to me when life gets mean to you. I will always be here for you and support you in everything. Kaile ni na socha that you're aloneee. I'll never forget hamro first call ani hamro stupid gossips. Yayayay! Love youuuuu. 💗</div>
- </div>
-</div>
+<button onclick="showPage(3)">Back to surprises ♡</button>
+</section>
 
-<div class="modal" id="cake">
- <div class="modalbox">
-  <button class="close" onclick="closeModal('cake')">×</button>
-  <h2>Make a wish, Abhuuu! ♡</h2>
-  <p>Close your eyes and wish for something beautiful.</p>
-  <div class="cake">🎂</div>
-  <div class="candle" id="flame">🕯️</div>
-  <p id="wishText">Tap the button when you're ready!</p>
-  <button onclick="blowCandle()">Blow the candles ✨</button>
- </div>
+<!-- PAGE 6: CAKE -->
+<section class="page detail" id="page6">
+<button class="back" onclick="showPage(3)">← Back to choices</button>
+<h1>Make a wish, Abhuuu! ♡</h1>
+<p>Close your eyes and make a beautiful wish.</p>
+<div class="card" style="text-align:center">
+<div class="cake">🎂</div>
+<div id="candles" style="font-size:35px">🕯️ 🕯️ 🕯️</div>
+<p id="wish">When you're ready, blow your candles!</p>
+<button onclick="blowCandles()">Blow the candles ✨</button>
 </div>
+<button onclick="showPage(3)">Back to surprises ♡</button>
+</section>
 
 <script>
-function showPage(n){
- document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
- document.getElementById('page'+n).classList.add('active');
- window.scrollTo(0,0);
+function showPage(number){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById('page'+number).classList.add('active');
+window.scrollTo(0,0);
 }
+
 function openGift(){
- document.getElementById('gift').classList.add('open');
- setTimeout(()=>showPage(2),850);
+document.getElementById('gift').classList.add('open');
+setTimeout(()=>showPage(2),900);
 }
-function openModal(id){document.getElementById(id).classList.add('show')}
-function closeModal(id){document.getElementById(id).classList.remove('show')}
-function blowCandle(){
- document.getElementById('flame').textContent='✨';
- document.getElementById('wishText').textContent='Your wish is on its way! Happy birthdayyy! 💗';
+
+function blowCandles(){
+document.getElementById('candles').textContent='✨ ✨ ✨';
+document.getElementById('wish').textContent='Your wish is on its way! Happy birthdayyy! 💗';
 }
 </script>
 </body>
